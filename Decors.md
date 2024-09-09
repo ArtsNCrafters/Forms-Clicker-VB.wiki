@@ -3,7 +3,8 @@ Decors can be purchased for `1000 + modifier` clicks.
 ### List of Available Decors:
 *  Progress Bar
 *  Date and Time Picker
-*  Chart (buggy)
+*  Glag
 *  Background Picker
 ### Deprecated Decors:
 * WebPage
+*  Chart (buggy)
