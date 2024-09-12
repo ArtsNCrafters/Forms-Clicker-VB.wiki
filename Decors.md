@@ -5,6 +5,8 @@ Decors can be purchased for `1000 + modifier` clicks.
 *  Date and Time Picker
 *  Glag
 *  Background Picker
+*  Password
+*  Scrapbook `password-obtainable`
 ### Deprecated Decors:
 * WebPage
 *  Chart (buggy)
