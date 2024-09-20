@@ -2,4 +2,4 @@
 * `CLICK`: gives you points based on the modifier
 * `UPGRADE`: adds the modifier by 1 at the cost of clicks.
 * `RANDOM DECOR`: gives a random decoration at the cost of clicks.
-* `DEV`: sets the modifier to 1000 and adds 1000 to the clicks. **_`(NOTE: THIS IS NOT GOING TO BE IN RELEASES)`_**
+* `DEV`: sets the modifier to the current modifier value and adds the amount of clicks you have to it. **_`(NOTE: THIS IS NOT GOING TO BE IN RELEASES)`_**
